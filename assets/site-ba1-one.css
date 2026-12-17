@@ -109,7 +109,7 @@ html[lang="ar"] .sec h2,html[lang="ar"] .mast__name{line-height:1.35;letter-spac
 
 /* before and after: generated illustrative pairs */
 .ba-grid{display:grid;gap:22px;margin-top:28px}
-@media(min-width:820px){.ba-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
 .ba-pair{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0;align-items:start}
 .ba-cell img{width:100%;height:auto;border-radius:10px;display:block}
 .ba-label{display:block;margin-top:6px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#6b7280}
@@ -122,4 +122,10 @@ html[dir="rtl"] .ba-label{letter-spacing:0}
 @media(max-width:767px){
   .mast__lang{min-height:44px; display:inline-flex; align-items:center}
   .btn{min-height:44px}
+}
+
+/* desktop: one pair per row, capped so each image stays legible */
+@media(min-width:820px){
+  .ba-grid{grid-template-columns:1fr; max-width:920px}
+  .ba-pair{max-width:920px}
 }
