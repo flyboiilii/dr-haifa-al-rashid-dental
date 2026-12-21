@@ -129,3 +129,8 @@ html[dir="rtl"] .ba-label{letter-spacing:0}
   .ba-grid{grid-template-columns:1fr; max-width:920px}
   .ba-pair{max-width:920px}
 }
+
+/* 3D poster section: one static 3D illustration, its own section. */
+.poster3d { margin: 26px 0 0; }
+.poster3d img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.poster3d figcaption { margin-top: 8px; font-size: 13px; color: var(--muted, #6b7280); }
